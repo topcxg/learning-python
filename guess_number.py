@@ -4,7 +4,7 @@ random_number = random.randint(1, 100)
 attempts = 0
 
 while True:
-  guess = int(input("Choose a number between 1 and 100 (letters will crash the program)"))
+  guess = int(input("Choose a number between 1 and 100 (letters will crash the program) "))
   if guess == random_number:
     attempts += 1
     print(f"Congrats, the number was {random_number}, it took you {attempts} guesses.")
@@ -14,11 +14,11 @@ while True:
       attempts = 0
 
       while True:
-        guess = int(input("Choose a number between 1 and 100 (letters will crash the program)"))
+        guess = int(input("Choose a number between 1 and 100 (letters will crash the program) "))
         if guess == random_number:
           attempts += 1
           print(f"Congrats, the number was {random_number}, it took you {attempts} guesses.")
-          again = input("Would you like to play again? (y/n)")
+          again = input("Would you like to play again? (y/n) ")
         elif guess > random_number:
               attempts += 1
               print("Too high.")
