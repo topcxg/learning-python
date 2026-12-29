@@ -1,0 +1,7 @@
+print("=== Python bill splitter ===")
+print()
+total = int(input("Total of the bill (no $ sign): "))
+people = int(input("Number of people: "))
+print()
+per_person = round(total / people, 2)
+print(f"Each person pays {per_person}$.")
