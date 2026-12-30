@@ -12,7 +12,8 @@ while True:
     while again == "y":
       random_number = random.randint(1, 100)
       attempts = 0
-
+      # number is always same after first y
+      # need to add break to n
       while True:
         guess = int(input("Choose a number between 1 and 100 (letters will crash the program) "))
         if guess == random_number:
